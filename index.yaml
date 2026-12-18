@@ -338,6 +338,16 @@ entries:
     version: 0.1.2
   worker:
   - apiVersion: v2
+    appVersion: v1.3.57
+    created: "2026-12-18T00:42:49.064303793Z"
+    description: A Helm chart for Skyramp worker
+    digest: 4972f33bc3555e1a034f5a45f5f9c67dda7eaac4b4ff729e89fb76ede4b9751f
+    name: worker
+    type: application
+    urls:
+    - https://github.com/letsramp/helm/releases/download/worker-0.2.122/worker-0.2.122.tgz
+    version: 0.2.122
+  - apiVersion: v2
     appVersion: v1.3.56
     created: "2026-11-14T06:23:26.941110994Z"
     description: A Helm chart for Skyramp worker
@@ -2497,4 +2507,4 @@ entries:
     urls:
     - https://github.com/letsramp/helm/releases/download/worker-0.1.4/worker-0.1.4.tgz
     version: 0.1.4
-generated: "2026-11-14T06:23:26.94220787Z"
+generated: "2026-12-18T00:42:49.064761255Z"
